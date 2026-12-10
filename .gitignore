@@ -1,0 +1,24 @@
+# Generated crawls and downloaded assets
+Arknights_Archive/
+sample/
+sample_run/
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+assets.csv
+crawler.log
+
+# Local Python and build artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec.bak
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
